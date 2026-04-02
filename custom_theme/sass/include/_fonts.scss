@@ -1,0 +1,39 @@
+@font-face {
+    font-family: 'Futura';
+    src: url('../assets/fonts/FuturaBT-Book.eot');
+    src: url('../assets/fonts/FuturaBT-Book.eot?#iefix') format('embedded-opentype'),
+        url('../assets/fonts/FuturaBT-Book.woff2') format('woff2'),
+        url('../assets/fonts/FuturaBT-Book.woff') format('woff'),
+        url('../assets/fonts/FuturaBT-Book.ttf') format('truetype'),
+        url('../assets/fonts/FuturaBT-Book.svg#FuturaBT-Book') format('svg');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Medium';
+    src: url('../assets/fonts/FuturaBT-Medium.eot');
+    src: url('../assets/fonts/FuturaBT-Medium.eot?#iefix') format('embedded-opentype'),
+        url('../assets/fonts/FuturaBT-Medium.woff2') format('woff2'),
+        url('../assets/fonts/FuturaBT-Medium.woff') format('woff'),
+        url('../assets/fonts/FuturaBT-Medium.ttf') format('truetype'),
+        url('../assets/fonts/FuturaBT-Medium.svg#FuturaBT-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Bold';
+    src: url('../assets/fonts/Futura-Bold.eot');
+    src: url('../assets/fonts/Futura-Bold.eot?#iefix') format('embedded-opentype'),
+        url('../assets/fonts/Futura-Bold.woff2') format('woff2'),
+        url('../assets/fonts/Futura-Bold.woff') format('woff'),
+        url('../assets/fonts/Futura-Bold.ttf') format('truetype'),
+        url('../assets/fonts/Futura-Bold.svg#Futura-Bold') format('svg');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+

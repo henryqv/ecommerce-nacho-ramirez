@@ -1,0 +1,10 @@
+@media (max-width: 640px){
+span.precio-purificadores {
+    position: absolute;
+    right: 20px;
+    margin: 0px;
+    padding: 0px;
+    top: 80px;
+    font-size: 20px;
+}
+}

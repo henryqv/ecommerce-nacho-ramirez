@@ -1,0 +1,97 @@
+@mixin maintext {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: 'Futura';
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+@mixin transition {
+    transition: all 0.1s linear;
+    -webkit-transition: all 0.1s linear;
+}
+
+@mixin transition2 {
+    transition: all 0.2s linear;
+    -webkit-transition: all 0.2s linear;
+}
+
+@mixin transition3 {
+    transition: all 0.3s linear;
+    -webkit-transition: all 0.3s linear;
+}
+
+@mixin aftertitle {
+    background: $steel;
+    content: '';
+    display: block;
+    height: 7px;
+    width: 60px;
+}
+
+@mixin h1 {
+    color: $black;
+    font-family: 'Futura Medium';
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 42px;
+}
+
+@mixin h2 {
+    color: $black;
+    font-family: 'Futura Bold';
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 32px;
+    &:after {
+        @include aftertitle;
+    }
+    &.has-text-align-center {
+        margin: 40px auto 50px;
+        text-align: center;
+        width: fit-content;
+    }
+}
+
+@mixin h3 {
+    color: $black;
+    font-family: 'Futura Bold';
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 30px;
+}
+
+@mixin h4 {
+    color: $black;
+    font-family: 'Futura Bold';
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 24px;
+}
+
+@mixin parrafo {
+    color: $black;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 28px;
+}
+
+@mixin btn {
+    align-items: center;
+    background: $lightsteel;
+    border: solid 2px $lightsteel;
+    border-radius: 20px;
+    color: $darkgray;
+    display: flex;
+    font-size: 20px;
+    font-weight: 700;
+    height: 39px;
+    justify-content: center;
+    text-transform: uppercase;
+    width: 240px;
+    &:hover {
+        background: $black;
+        border: solid 2px $black;
+        color: $white;
+    }
+}
